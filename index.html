@@ -129,7 +129,9 @@ section{scroll-margin-top:40px}
 .stats{display:flex;flex-wrap:wrap;gap:34px;margin-top:30px}
 .stats b{display:block;font-size:34px;line-height:1.1;color:var(--blue)}
 .stats span{font-size:13px;color:var(--muted)}
-@media(max-width:640px){</style>
+@media(max-width:640px){/* El fondo decorativo ensanchaba la página en el móvil. */
+html,body{overflow-x:clip}
+</style>
 </head>
 <body>
 <div class="progress" id="progress"></div>
@@ -145,6 +147,7 @@ section{scroll-margin-top:40px}
   <strong><img src="icon.png" alt="">NimboTweaks</strong>
   <a href="#pantallas">Pantallas</a>
   <a href="#funciones">Funciones</a>
+<a href="#ajustes">Ajustes</a>
   <a href="#preguntas">Preguntas</a>
   <a class="keep" href="#descargar">Descargar</a>
 </nav>
@@ -204,6 +207,227 @@ section{scroll-margin-top:40px}
     </div>
   </section>
 
+  <section id="ajustes">
+    <style>#ajustes details{background:var(--panel);border:1px solid var(--line);border-radius:14px;margin:10px 0;text-align:left}#ajustes summary{cursor:pointer;padding:16px 20px;font-weight:700}#ajustes summary span{color:var(--muted);font-weight:400;margin-left:8px}#ajustes ul{list-style:none;margin:0;padding:0 20px 12px}#ajustes li{border-top:1px solid var(--line);padding:10px 0;color:var(--muted);overflow-wrap:anywhere}#ajustes li strong{color:var(--text);display:block}</style>
+    <h2>Todos los ajustes</h2>
+    <p class="sub">204 opciones. Abre una categoría para ver qué hace cada una.</p>
+      <details><summary>Juegos <span>25</span></summary><ul>
+        <li><strong>Ocultar el cursor en los clips</strong> Game Bar omite el puntero al grabar partidas. Útil para capturas de juego sin el cursor encima.</li>
+        <li><strong>Grabar clips sin sonido</strong> Desactiva el audio en las nuevas grabaciones de Game Bar. El juego se sigue escuchando mientras jugás.</li>
+        <li><strong>Clips en segundo plano solo con corriente</strong> Pausa la grabación de los últimos momentos al usar batería, si esa función de Game Bar está activa.</li>
+        <li><strong>Impulso de CPU al máximo conectado</strong> Deja que el procesador suba de frecuencia sin reservas. Si tu PC ya usa Alto rendimiento, no notarás cambio.</li>
+        <li><strong>Sin estacionar núcleos conectado</strong> Mantiene todos los núcleos despiertos; puede reducir tirones en equipos con plan Equilibrado.</li>
+        <li><strong>PCI Express sin ahorro conectado</strong> La tarjeta gráfica no baja su enlace para ahorrar. Gasta algo más de energía.</li>
+        <li><strong>Refrigeración activa conectado</strong> Sube el ventilador antes de frenar el procesador. Puede hacer más ruido.</li>
+        <li><strong>Activar modo gaming</strong> Activa el Modo de juego y selecciona el plan de alto rendimiento.</li>
+        <li><strong>Optimizar Windows para juegos</strong> Activa Modo de juego, desactiva Game DVR y usa alto rendimiento.</li>
+        <li><strong>Ocultar Game Bar</strong> Reduce el panel de inicio de Game Bar en versiones compatibles.</li>
+        <li><strong>Pantalla completa compatible</strong> Cambia el comportamiento de optimizaciones de pantalla completa en versiones compatibles. Puede variar el rendimiento.</li>
+        <li><strong>Modo juego individual</strong> Activa solamente Modo de juego de Windows, conservando el plan de energía actual.</li>
+        <li><strong>Desactivar captura en segundo plano</strong> Desactiva capturas de Game DVR, sin cambiar OBS ni la prioridad de los procesos.</li>
+        <li><strong>Sin Game Bar desde el mando</strong> Evita que el botón del mando abra Game Bar.</li>
+        <li><strong>Sin atajo de captura de juego</strong> Desactiva el atajo personalizable de captura de Game Bar.</li>
+        <li><strong>Sin atajo de grabación</strong> Desactiva el atajo personalizable de grabación de Game Bar.</li>
+        <li><strong>Sin grabación histórica por atajo</strong> Desactiva el atajo para guardar una grabación histórica de Game Bar.</li>
+        <li><strong>Sin atajo de cámara de Game Bar</strong> Desactiva el acceso personalizado de cámara de Game Bar. Conserva los permisos de cámara.</li>
+        <li><strong>Sin atajo de micrófono de Game Bar</strong> Desactiva el atajo personalizado de captura del micrófono de Game Bar.</li>
+        <li><strong>Sin atajo personalizado de Game Bar</strong> Desactiva el atajo personalizado de Game Bar en versiones compatibles.</li>
+        <li><strong>Sin atajo de Teclas especiales</strong> Pulsar Shift cinco veces ya no abre el aviso. No lo actives si usas Teclas especiales. Se aplica al volver a iniciar sesión.</li>
+        <li><strong>Sin atajo de Teclas filtro</strong> Mantener Shift derecho ya no activa Teclas filtro. No lo actives si las usas. Se aplica al volver a iniciar sesión.</li>
+        <li><strong>Sin atajo de Teclas de alternancia</strong> Mantener Bloq Num ya no activa sus pitidos. Se aplica al volver a iniciar sesión.</li>
+        <li><strong>No bajar otros sonidos en llamadas</strong> Windows deja de bajar el volumen del juego cuando detecta una llamada.</li>
+        <li><strong>USB sin suspensión conectado</strong> Evita que Windows duerma mouse, teclado o mando USB para ahorrar.</li>
+      </ul></details>
+      <details><summary>Rendimiento y energía <span>32</span></summary><ul>
+        <li><strong>Reposo del disco con corriente</strong> Pone el disco en reposo tras 20 minutos sin actividad. En discos mecánicos, reanudar el acceso puede llevar unos segundos.</li>
+        <li><strong>Reposo del disco en batería</strong> Solicita el reposo tras 10 minutos de inactividad en batería. Depende del disco y su controlador.</li>
+        <li><strong>Pausar presentación en batería</strong> Mantiene fijo el fondo al desconectar el cargador si usás una presentación de imágenes de Windows.</li>
+        <li><strong>Pantalla en reposo a los 5 minutos en batería</strong> Apaga la pantalla tras cinco minutos sin actividad mientras usás batería. No suspende el equipo.</li>
+        <li><strong>Pantalla en reposo a los 30 minutos conectado</strong> Apaga la pantalla tras media hora sin actividad cuando el equipo está conectado a corriente.</li>
+        <li><strong>Suspender tras 1 hora conectado</strong> Suspende el equipo tras una hora sin actividad cuando está conectado a corriente. Guardá el trabajo antes de dejarlo sin supervisión.</li>
+        <li><strong>Arrastrar ventanas solo con el contorno</strong> Al mover una ventana se ve solo su borde. Se aplica al volver a iniciar sesión.</li>
+        <li><strong>Menús más rápidos</strong> Los menús se abren con menos espera. Se aplica al volver a iniciar sesión.</li>
+        <li><strong>Activar alto rendimiento</strong> Cambia el plan de energía de Windows a alto rendimiento.</li>
+        <li><strong>Mouse más preciso</strong> Desactiva la aceleración del mouse para que el movimiento sea más predecible.</li>
+        <li><strong>Vista previa del mouse ajustada</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>Teclado más rápido</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>CPU al 85 % en batería</strong> Limita la CPU al 85 % mientras usas batería en el plan activo. Reduce consumo potencialmente a costa de rendimiento.</li>
+        <li><strong>CPU al 100 % conectado</strong> Permite el estado máximo de CPU en el plan activo al estar conectado a corriente. Puede aumentar consumo.</li>
+        <li><strong>Pantalla en reposo a los 3 minutos</strong> Apaga la pantalla tras tres minutos de inactividad en batería.</li>
+        <li><strong>Pantalla en reposo a los 15 minutos</strong> Apaga la pantalla tras quince minutos de inactividad conectado a corriente.</li>
+        <li><strong>Plan equilibrado de energía</strong> Selecciona el plan equilibrado sin aplicar otros cambios.</li>
+        <li><strong>CPU mínima al 5 % en batería</strong> Permite reducir el estado mínimo del procesador con poca carga en batería.</li>
+        <li><strong>CPU mínima al 5 % conectado</strong> Permite reducir el estado mínimo del procesador con poca carga conectado a corriente.</li>
+        <li><strong>Suspender tras 15 minutos en batería</strong> Configura la suspensión tras 15 minutos de inactividad en batería.</li>
+        <li><strong>Suspender tras 30 minutos conectado</strong> Configura la suspensión tras 30 minutos de inactividad conectado a corriente.</li>
+        <li><strong>Pantalla siempre encendida conectado</strong> La pantalla no se apaga sola mientras estés conectado a la corriente.</li>
+        <li><strong>No suspender conectado</strong> El equipo no se suspende solo conectado. Útil para directos y descargas.</li>
+        <li><strong>Hibernar tras 2 horas en batería</strong> Guarda la sesión y apaga si queda olvidado sin cargador. No disponible en todos los equipos.</li>
+        <li><strong>Ahorro de batería al 30 %</strong> Activa el ahorro de batería de Windows cuando queda un 30 %.</li>
+        <li><strong>Menos brillo con ahorro de batería</strong> Baja el brillo al 50 % del que tengas cuando entra el ahorro de batería.</li>
+        <li><strong>Brillo al 60 % en batería</strong> Fija un brillo moderado sin cargador. Solo en pantallas de portátil.</li>
+        <li><strong>Sin reactivación programada en batería</strong> Las tareas programadas no despiertan el equipo sin cargador.</li>
+        <li><strong>Sin impulso de CPU en batería</strong> Menos calor y más batería, a cambio de menos velocidad punta.</li>
+        <li><strong>Refrigeración pasiva en batería</strong> Frena el procesador antes de subir el ventilador, solo sin cargador.</li>
+        <li><strong>Sin precarga del Explorador</strong> No mantiene una ventana del Explorador cargada de antemano.</li>
+        <li><strong>Abrir apps de inicio sin esperar</strong> No espera a que Windows esté en reposo para abrirlas.</li>
+      </ul></details>
+      <details><summary>Sistema <span>79</span></summary><ul>
+        <li><strong>Inicio a la izquierda</strong> Alinea Inicio y las aplicaciones de la barra de tareas a la izquierda en Windows 11. Puede requerir volver a iniciar sesión.</li>
+        <li><strong>Casillas para seleccionar archivos</strong> Agrega casillas en el Explorador para seleccionar varios archivos sin mantener Ctrl. Se aplica al volver a abrirlo.</li>
+        <li><strong>Ocultar globos del Explorador</strong> Oculta los detalles emergentes al pasar el cursor sobre archivos y carpetas. Volvé a abrir el Explorador para ver el cambio.</li>
+        <li><strong>Sin vista rápida del escritorio</strong> Desactiva la vista del escritorio al pasar el ratón por la esquina de la barra.</li>
+        <li><strong>Bloq Num activado al iniciar</strong> Deja el teclado numérico activado al iniciar sesión.</li>
+        <li><strong>Barras de desplazamiento siempre visibles</strong> Las barras de desplazamiento dejan de ocultarse solas.</li>
+        <li><strong>Porcentaje de batería en la barra</strong> Muestra el porcentaje de batería, en las versiones de Windows 11 que lo admiten.</li>
+        <li><strong>Reducir apps en segundo plano</strong> Limita algunas apps de fondo. Podrían dejar de llegar notificaciones.</li>
+        <li><strong>Desactivar efectos visuales</strong> Reduce transparencias y animaciones. Algunos cambios requieren volver a iniciar sesión.</li>
+        <li><strong>Búsqueda más limpia</strong> Oculta el modo destacado de búsqueda de Windows.</li>
+        <li><strong>Ocultar Widgets</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>Ocultar Chat</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>Ocultar Vista de tareas</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>Mostrar extensiones</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>Mostrar archivos ocultos</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>Ruta completa del Explorador</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>Explorador en Este equipo</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>Sin archivos recientes</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>Sin carpetas frecuentes</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>Modo oscuro de Windows</strong> Cambia el tema de aplicaciones y del sistema a oscuro. Es reversible desde el mismo panel.</li>
+        <li><strong>Mostrar segundos en el reloj</strong> Muestra los segundos en el reloj de la barra de tareas. Puede requerir reiniciar el Explorador.</li>
+        <li><strong>Finalizar tarea desde la barra</strong> Añade Finalizar tarea al menú contextual de la barra de tareas en versiones compatibles.</li>
+        <li><strong>Reducir retraso de inicio</strong> Quita el retraso heredado que Windows aplica a algunas aplicaciones al iniciar sesión.</li>
+        <li><strong>Desactivar Aero Shake</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>Sin sugerencias de Snap</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>No agrupar botones de tareas</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>Búsqueda de Inicio más limpia</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>Listas del Explorador más rápidas</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>Sin sombras del Explorador</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>Barra de estado del Explorador</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>Explorador separado</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>Sin avisos de disco lleno</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>Pantalla de bloqueo limpia</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>Sin precarga de Edge</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>Sin recientes en listas rápidas</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>Conservar miniaturas</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>Composición visual estable</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>Más aplicaciones fijadas en Inicio</strong> Selecciona la distribución con más aplicaciones fijadas en Windows 11 compatible.</li>
+        <li><strong>Mostrar todos los accesos de Inicio</strong> Muestra de forma predeterminada todos los elementos fijados en Inicio, si la versión lo admite.</li>
+        <li><strong>Mantener color de acento manual</strong> Evita que Windows cambie automáticamente el color de acento según el fondo.</li>
+        <li><strong>Color de acento en ventanas</strong> Usa el color de acento en los bordes de ventanas compatibles.</li>
+        <li><strong>Ocultar botón de Copilot</strong> Quita Copilot de la barra de tareas.</li>
+        <li><strong>Ocultar asistente de la barra</strong> Quita el acompañante de la barra de tareas, si tu Windows lo tiene.</li>
+        <li><strong>No fijar Copilot web</strong> Evita que Copilot web quede anclado en la barra.</li>
+        <li><strong>Sin contadores en la barra</strong> Los iconos dejan de mostrar números de avisos.</li>
+        <li><strong>Sin parpadeo en la barra</strong> Las apps dejan de parpadear para llamar la atención.</li>
+        <li><strong>Sin esquina de escritorio</strong> Desactiva el botón invisible que muestra el escritorio.</li>
+        <li><strong>Sin botón de compartir ventana</strong> Quita el botón para compartir desde la barra durante llamadas.</li>
+        <li><strong>Mostrar todos los iconos junto al reloj</strong> No esconde iconos en la flecha de la barra.</li>
+        <li><strong>Sin campana de notificaciones</strong> Oculta el icono de campana junto al reloj.</li>
+        <li><strong>Barra solo en la pantalla principal</strong> Con dos monitores, la barra aparece solo en el principal.</li>
+        <li><strong>Iconos solo en su pantalla</strong> Cada monitor muestra en su barra solo sus ventanas.</li>
+        <li><strong>No agrupar en la segunda pantalla</strong> Muestra cada ventana por separado en la barra del segundo monitor.</li>
+        <li><strong>Abrir la última ventana con un clic</strong> Al pulsar un icono agrupado se abre la última ventana usada.</li>
+        <li><strong>Inicio en vista de lista</strong> Muestra todas las apps como lista.</li>
+        <li><strong>Sin Enlace Móvil en Inicio</strong> Quita el panel del teléfono junto a Inicio.</li>
+        <li><strong>Explorador compacto</strong> Menos espacio entre archivos y carpetas.</li>
+        <li><strong>Letra de unidad primero</strong> Muestra (C:) antes del nombre del disco.</li>
+        <li><strong>Menús del Explorador visibles</strong> Deja siempre a la vista la barra de menús clásica donde exista.</li>
+        <li><strong>Panel lateral sigue la carpeta</strong> El panel izquierdo se abre hasta la carpeta actual.</li>
+        <li><strong>Panel lateral con todas las carpetas</strong> Muestra también Panel de control y Papelera en el panel.</li>
+        <li><strong>Iconos en lugar de miniaturas</strong> Carga carpetas con iconos, sin previsualizar imágenes.</li>
+        <li><strong>Miniaturas sin icono encima</strong> Quita el icono del programa sobre las miniaturas.</li>
+        <li><strong>Sin asistente para compartir</strong> Usa los permisos clásicos en vez del asistente.</li>
+        <li><strong>Avisar al combinar carpetas</strong> Pregunta antes de mezclar dos carpetas con el mismo nombre.</li>
+        <li><strong>Reabrir carpetas al iniciar sesión</strong> Vuelve a abrir las carpetas que tenías.</li>
+        <li><strong>Color en archivos comprimidos</strong> Distingue por color los archivos comprimidos o cifrados.</li>
+        <li><strong>Sin panel de vista previa</strong> Evita cargar previsualizadores de archivos.</li>
+        <li><strong>Escribir busca en la carpeta</strong> Al teclear en una carpeta, el texto va a la búsqueda.</li>
+        <li><strong>Alt+Tab sin pestañas de Edge</strong> Alt+Tab muestra solo ventanas.</li>
+        <li><strong>Sin acoplar ventanas al arrastrar</strong> Arrastrar a un borde ya no cambia el tamaño. Se aplica al volver a iniciar sesión.</li>
+        <li><strong>Sin sugerir segunda ventana</strong> Al acoplar una ventana no propone otra para el hueco.</li>
+        <li><strong>Sin diseños al maximizar</strong> No despliega la barra de diseños al arrastrar arriba.</li>
+        <li><strong>Fondo de pantalla sin compresión</strong> El fondo JPG conserva toda su calidad. Vuelve a ponerlo para verlo.</li>
+        <li><strong>Sin Sensor de almacenamiento</strong> Windows deja de borrar archivos por su cuenta.</li>
+        <li><strong>Sin iluminación dinámica</strong> Windows deja de controlar las luces RGB compatibles.</li>
+        <li><strong>Las apps no controlan las luces</strong> La app en primer plano deja de cambiar las luces RGB.</li>
+        <li><strong>No cambiar mi impresora predeterminada</strong> Windows deja de elegir como predeterminada la última usada.</li>
+        <li><strong>Sin aviso de cambio de hora</strong> No avisa cuando cambia el horario de verano.</li>
+      </ul></details>
+      <details><summary>Privacidad <span>56</span></summary><ul>
+        <li><strong>Limitar sugerencias por uso</strong> Evita que Windows use las aplicaciones que abrís para personalizar Inicio y la búsqueda.</li>
+        <li><strong>Portapapeles solo en este equipo</strong> Desactiva la sincronización del portapapeles entre dispositivos. Podés seguir usando el historial local.</li>
+        <li><strong>Ocultar avisos al bloquear</strong> Oculta las notificaciones emergentes en la pantalla de bloqueo. Podés consultarlas al desbloquear Windows.</li>
+        <li><strong>Sin reconocimiento de voz en línea</strong> Apaga el reconocimiento de voz en la nube. El dictado en línea puede dejar de funcionar.</li>
+        <li><strong>No enviar datos de escritura</strong> Evita que Windows envíe datos sobre cómo escribes para mejorar el teclado.</li>
+        <li><strong>Sin diccionario personal de escritura</strong> Windows deja de aprender de tu texto, tu letra y tus contactos.</li>
+        <li><strong>Sin peticiones de opinión</strong> Windows deja de pedirte comentarios.</li>
+        <li><strong>Privacidad recomendada</strong> Desactiva el ID de publicidad, sugerencias y experiencias personalizadas.</li>
+        <li><strong>Reducir sugerencias de Windows</strong> Reduce contenido promocional y sugerencias del menú Inicio.</li>
+        <li><strong>Reducir notificaciones de sugerencias</strong> Reduce avisos de sugerencias y proveedores sincronizados.</li>
+        <li><strong>Sin sugerencias en bloqueo</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>Sin consejos de Windows</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>Sin pantalla de bienvenida</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>Sin sugerencias en Configuración</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>Sin recomendaciones de Inicio</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>Sin historial de actividad</strong> Evita que Windows publique y cargue el historial de actividad del usuario.</li>
+        <li><strong>Silenciar notificaciones</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>Sin sonidos de notificación</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>Desactivar historial del portapapeles</strong> Puedes restaurar el valor anterior al apagar este ajuste.</li>
+        <li><strong>Sin historial de búsqueda del Explorador</strong> Evita sugerencias basadas en búsquedas anteriores del Explorador. Directiva para ediciones compatibles.</li>
+        <li><strong>Sin reproducción automática</strong> Evita las opciones automáticas de reproducción al conectar dispositivos extraíbles.</li>
+        <li><strong>No fijar Recall</strong> Evita que Recall quede anclado en la barra.</li>
+        <li><strong>Sin avisos de Copilot</strong> Oculta las invitaciones a usar Copilot.</li>
+        <li><strong>Sin apps recién agregadas</strong> Inicio deja de mostrar lo último instalado.</li>
+        <li><strong>Sin apps más usadas</strong> Inicio deja de listar lo que más abres.</li>
+        <li><strong>Sin avisos de cuenta en Inicio</strong> Quita recordatorios de la cuenta Microsoft en Inicio.</li>
+        <li><strong>Ocultar mi usuario en Inicio</strong> No muestra tu nombre ni tu foto en Inicio.</li>
+        <li><strong>Sin archivos de Office en la nube</strong> Acceso rápido deja de mostrar documentos de Office.com.</li>
+        <li><strong>Sin apps instaladas solas</strong> Windows deja de instalar apps sugeridas.</li>
+        <li><strong>Sin apps promocionadas</strong> Desactiva la promoción de apps preinstaladas.</li>
+        <li><strong>Sin apps del fabricante</strong> Desactiva las apps promocionadas por el fabricante del equipo.</li>
+        <li><strong>No reinstalar apps promocionadas</strong> Evita que vuelvan las apps de promoción.</li>
+        <li><strong>Sin contenido entregado solo</strong> Corta la entrega automática de promociones.</li>
+        <li><strong>Sin contenido por suscripción</strong> Desactiva recomendaciones que Microsoft envía.</li>
+        <li><strong>Sin funciones promocionadas</strong> No recibe funciones de prueba con fines promocionales.</li>
+        <li><strong>Sin sugerencias en la línea de tiempo</strong> Quita sugerencias entre tus actividades.</li>
+        <li><strong>Sin sugerencias extra de Configuración</strong> Oculta dos tipos más de contenido sugerido en Configuración.</li>
+        <li><strong>Sin consejos al bloquear</strong> Quita datos curiosos de la pantalla de bloqueo.</li>
+        <li><strong>Sin &quot;termina de configurar tu equipo&quot;</strong> No vuelve a mostrar la pantalla de configuración pendiente.</li>
+        <li><strong>Sin avisos de cuenta en Configuración</strong> Quita recordatorios de la cuenta en Configuración.</li>
+        <li><strong>Sin apps sugeridas al compartir</strong> El menú Compartir deja de proponer apps.</li>
+        <li><strong>Sin avisos para vincular el móvil</strong> Apaga las invitaciones a conectar tu teléfono.</li>
+        <li><strong>Sin aviso de copia de seguridad</strong> Quita el recordatorio de Copia de seguridad de Windows.</li>
+        <li><strong>Sin notificaciones sugeridas</strong> Apaga las notificaciones de sugerencias.</li>
+        <li><strong>No compartir idiomas con sitios web</strong> Los sitios dejan de recibir tu lista de idiomas.</li>
+        <li><strong>Sin historial de búsqueda del equipo</strong> La búsqueda no guarda lo que buscas en este equipo.</li>
+        <li><strong>Sin destacados en el buscador</strong> Quita las ilustraciones y tendencias del buscador.</li>
+        <li><strong>Sin apps de la Store al buscar</strong> La búsqueda no propone apps de la tienda.</li>
+        <li><strong>Sin búsqueda en tu nube personal</strong> No busca en los archivos de tu cuenta Microsoft.</li>
+        <li><strong>Sin búsqueda en la nube del trabajo</strong> No busca en la cuenta de tu trabajo o escuela.</li>
+        <li><strong>Sin datos de escritura para sugerencias</strong> El teclado deja de guardar estadísticas de cómo escribes.</li>
+        <li><strong>Retirar consentimiento de privacidad de voz</strong> Marca como no aceptada la política de personalización.</li>
+        <li><strong>Desactivar Copilot de Windows</strong> Marca Copilot y el chat de Bing como no disponibles para tu usuario.</li>
+        <li><strong>Sin Copilot en Word</strong> Apaga Copilot en Word, si tienes Office.</li>
+        <li><strong>Sin Copilot en Excel</strong> Apaga Copilot en Excel, si tienes Office.</li>
+        <li><strong>Sin Copilot en OneNote</strong> Apaga Copilot en OneNote, si tienes Office.</li>
+      </ul></details>
+      <details><summary>Red <span>8</span></summary><ul>
+        <li><strong>Consulta de red local</strong> Al mostrar la conexión, NimboTweaks lee IP y DNS sin contactar al servidor de latencia. Las pruebas manuales siguen disponibles.</li>
+        <li><strong>Ocultar la conexión a los 15 s</strong> NimboTweaks vuelve a ocultar IP, DNS y latencia 15 segundos después de mostrarlos.</li>
+        <li><strong>Prueba TCP extendida</strong> Amplía la prueba manual de estabilidad de 5 a 10 intentos y muestra la diferencia entre el tiempo mínimo y el máximo.</li>
+        <li><strong>Vaciar caché DNS</strong> Vacía la caché DNS del sistema para solucionar problemas de resolución.</li>
+        <li><strong>DNS seguro preferido</strong> Configura la preferencia DNS compatible con el sistema. No garantiza menos ping.</li>
+        <li><strong>No registrar documentos remotos</strong> Evita rastrear documentos de red en las listas rápidas. Directiva para ediciones compatibles; no cambia la velocidad de Internet.</li>
+        <li><strong>Wi-Fi de máximo rendimiento conectado</strong> Reduce el ahorro energético del adaptador Wi-Fi conectado a corriente. Depende del controlador.</li>
+        <li><strong>Wi-Fi con ahorro moderado en batería</strong> Configura ahorro moderado de Wi-Fi en batería. Puede afectar la respuesta de la red.</li>
+      </ul></details>
+      <details><summary>Limpieza <span>4</span></summary><ul>
+        <li><strong>Conservar registros de diagnóstico</strong> Excluye archivos .log, .etl y .dmp del análisis y la limpieza de temporales de NimboTweaks.</li>
+        <li><strong>Conservar instaladores</strong> Excluye paquetes .msi, .msix, .msp, .cab y ejecutables .exe de la limpieza de temporales.</li>
+        <li><strong>Conservar archivos comprimidos</strong> Protege archivos .zip, .7z, .rar, .tar y .gz en la carpeta temporal cuando usás NimboTweaks.</li>
+        <li><strong>Limpiar temporales</strong> Elimina temporales de más de 24 horas. Esta acción no se puede deshacer.</li>
+      </ul></details>
+  </section>
   <section id="como">
     <h2 class="reveal">Cómo se usa</h2>
     <p class="sub reveal">Tres pasos.</p>
