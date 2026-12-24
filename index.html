@@ -10,7 +10,7 @@
 <link rel="icon" href="icon.png">
 <meta property="og:title" content="NimboTweaks">
 <meta property="og:description" content="Optimizador gratuito para Windows 10 y 11 con ajustes reversibles.">
-<meta property="og:image" content="https://nimbotweaks.github.io/img/optimize.jpg">
+<meta property="og:image" content="https://nimbotweaks.github.io/img/optimize.jpg?v=71">
 <style>
 :root{color-scheme:dark;--bg:#070a14;--panel:#111a2bcc;--line:#26344f;--text:#edf3fc;--muted:#9aa9bf;--blue:#72a7ff;--violet:#b49aff;--cyan:#4fd8ff}
 *{box-sizing:border-box}
@@ -165,22 +165,22 @@ html,body{overflow-x:clip}
       <div><b data-n="204">204</b><span>ajustes</span></div>
       <div><b data-n="13">13</b><span>perfiles</span></div>
     </div>
-    <div class="frame reveal"><div class="bar"><i></i><i></i><i></i></div><img src="img/home.jpg" width="1600" height="530" alt="Panel de inicio de NimboTweaks con uso de CPU, memoria y disco"></div>
+    <div class="frame reveal"><div class="bar"><i></i><i></i><i></i></div><img src="img/home.jpg?v=71" width="1600" height="985" alt="Panel de inicio de NimboTweaks con uso de CPU, memoria y disco"></div>
   </header>
 
   <div class="ticker" aria-hidden="true"><div><span>✦ Gaming</span><span>✦ Limpieza</span><span>✦ Red y Wi-Fi</span><span>✦ Inicio de Windows</span><span>✦ Privacidad</span><span>✦ Energía</span><span>✦ Gaming</span><span>✦ Limpieza</span><span>✦ Red y Wi-Fi</span><span>✦ Inicio de Windows</span><span>✦ Privacidad</span><span>✦ Energía</span></div></div>
 
   <section id="pantallas" class="gallery reveal">
     <h2>Así se ve</h2>
-    <p class="sub">Capturas de una versión anterior, con datos de ejemplo. La versión actual puede verse distinta.</p>
+    <p class="sub">Capturas de NimboTweaks 0.9.71, con datos de ejemplo.</p>
     <div class="tabs" role="tablist">
-      <button role="tab" aria-selected="true" data-img="optimize" data-text="Ajustes para jugar, con su nivel de impacto e indicador de activo.">Gaming</button>
+      <button role="tab" aria-selected="true" data-img="optimize" data-text="Ajustes para jugar, con su nivel de impacto.">Gaming</button>
       <button role="tab" aria-selected="false" data-img="cleanup" data-text="Limpieza y análisis de almacenamiento.">Limpieza</button>
       <button role="tab" aria-selected="false" data-img="settings" data-text="Idioma, tema, color de acento, animaciones y modo streamer.">Configuración</button>
       <button role="tab" aria-selected="false" data-img="home" data-text="El estado del equipo de un vistazo.">Inicio</button>
     </div>
-    <div class="frame"><div class="bar"><i></i><i></i><i></i></div><img id="shot" src="img/optimize.jpg" alt="Ajustes para jugar, con su nivel de impacto e indicador de activo."></div>
-    <p class="caption" id="caption">Ajustes para jugar, con su nivel de impacto e indicador de activo.</p>
+    <div class="frame"><div class="bar"><i></i><i></i><i></i></div><img id="shot" src="img/optimize.jpg?v=71" alt="Ajustes para jugar, con su nivel de impacto."></div>
+    <p class="caption" id="caption">Ajustes para jugar, con su nivel de impacto.</p>
   </section>
 
   <section id="funciones">
@@ -470,7 +470,7 @@ const shot = document.getElementById('shot'), caption = document.getElementById(
 document.querySelectorAll('.tabs button').forEach(button => button.onclick = () => {
   document.querySelectorAll('.tabs button').forEach(b => b.setAttribute('aria-selected', String(b === button)));
   shot.classList.remove('swap'); void shot.offsetWidth; shot.classList.add('swap');
-  shot.src = 'img/' + button.dataset.img + '.jpg';
+  shot.src = 'img/' + button.dataset.img + '.jpg?v=71';
   shot.alt = caption.textContent = button.dataset.text;
 });
 const box = document.getElementById('lightbox'), big = document.getElementById('big');
