@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vortextweaks-app.github.io/sitemap.xml

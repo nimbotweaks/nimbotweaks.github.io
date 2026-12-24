@@ -3,7 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>VortexTweaks</title>
+<title>VortexTweaks: optimizador gratis para Windows 10 y 11</title>
+<link rel="canonical" href="https://vortextweaks-app.github.io/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"VortexTweaks","operatingSystem":"Windows 10, Windows 11","applicationCategory":"UtilitiesApplication","url":"https://vortextweaks-app.github.io/","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 <meta name="description" content="VortexTweaks: optimizador gratuito para Windows 10 y 11 con ajustes reversibles.">
 <link rel="icon" href="icon.png">
 <meta property="og:title" content="VortexTweaks">
@@ -127,10 +129,7 @@ section{scroll-margin-top:40px}
 .stats{display:flex;flex-wrap:wrap;gap:34px;margin-top:30px}
 .stats b{display:block;font-size:34px;line-height:1.1;color:var(--blue)}
 .stats span{font-size:13px;color:var(--muted)}
-.promo{position:fixed;right:74px;bottom:18px;z-index:7;display:flex;align-items:center;gap:14px;padding:12px 14px 12px 18px;border-radius:12px;background:linear-gradient(100deg,#c8303c,#1f8f55);font-weight:700;font-size:14px;box-shadow:0 14px 34px #0009}
-.promo button{border:0;background:#0003;color:#fff;border-radius:7px;width:28px;height:28px;cursor:pointer}
-@media(max-width:640px){.promo{left:12px;right:72px}.stats{gap:20px}}
-</style>
+@media(max-width:640px){</style>
 </head>
 <body>
 <div class="progress" id="progress"></div>
@@ -149,8 +148,6 @@ section{scroll-margin-top:40px}
   <a href="#preguntas">Preguntas</a>
   <a class="keep" href="#descargar">Descargar</a>
 </nav>
-
-<div class="promo">🎄 ¡Feliz Navidad! VortexTweaks es gratis<button aria-label="Cerrar aviso">✕</button></div>
 
 <main>
   <header class="hero">
@@ -260,7 +257,6 @@ function draw(t) {
   requestAnimationFrame(draw);
 }
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches) { addEventListener('resize', resize); resize(); requestAnimationFrame(draw); }
-document.querySelector('.promo button').onclick = e => e.target.parentElement.remove();
 // Barra de avance y botón para subir
 const bar = document.getElementById('progress'), top_ = document.getElementById('top');
 addEventListener('scroll', () => {
